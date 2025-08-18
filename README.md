@@ -60,10 +60,9 @@ metodo_pomodoro/
 
 ## 🚀 Instalación y Uso
 
-### Método 1: Descarga Directa
-1. Descarga o clona este repositorio
-2. Abre el archivo `index.html` en tu navegador web
-3. ¡Listo! La aplicación funciona completamente offline
+### Método 1: Enlace Navegador de tu preferencia
+# Disfruta del proyecto desde el siguiente enlace: 
+https://felipe-moreno-marciales.github.io/metodo_pomodoro/
 
 ### Método 2: Servidor Local
 ```bash
