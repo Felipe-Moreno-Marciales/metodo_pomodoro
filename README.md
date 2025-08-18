@@ -31,6 +31,7 @@ Una aplicación web moderna y elegante para gestionar tu tiempo usando la técni
 
 ☀️ Diseño limpio y brillante para trabajo diurno.
 
+
 ## 🛠️ Tecnologías Utilizadas
 
 - **HTML5**: Estructura semántica y accesible
