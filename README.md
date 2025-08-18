@@ -62,7 +62,7 @@ metodo_pomodoro/
 ### Método 1: Enlace Navegador de tu preferencia
 * Disfruta del proyecto desde el siguiente enlace
 
-https://felipe-moreno-marciales.github.io/metodo_pomodoro/
+https://felipe-moreno-marciales.github.io/Metodo_Pomodoro/
 
 ### Método 2: Servidor Local
 ```bash
