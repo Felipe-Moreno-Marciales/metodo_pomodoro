@@ -21,7 +21,7 @@ Una aplicación web moderna y elegante para gestionar tu tiempo usando la técni
 
 ## 🖥️ Capturas de Pantalla
 
-
+![alt text](image.png)
 
 ### Modo Oscuro
 ```
@@ -203,15 +203,3 @@ Este proyecto está bajo la licencia MIT. Consulta el archivo `LICENSE` para má
 ---
 
 ⭐ ¡Si te gusta este proyecto, dale una estrella en GitHub!
-
-## 📋 Changelog
-
-### v1.0.0 (Agosto 2025)
-- ✨ Lanzamiento inicial
-- 🎨 Interfaz moderna con modo oscuro/claro
-- ⏱️ Temporizador Pomodoro completo
-- 📊 Sistema de estadísticas
-- 🔧 Panel de configuración
-- 📱 Diseño responsivo
-- 🔊 Notificaciones y sonidos
-- ⌨️ Atajos de teclado
