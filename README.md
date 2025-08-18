@@ -61,7 +61,8 @@ metodo_pomodoro/
 ## 🚀 Instalación y Uso
 
 ### Método 1: Enlace Navegador de tu preferencia
-### Disfruta del proyecto desde el siguiente enlace: 
+Disfruta del proyecto desde el siguiente enlace
+
 https://felipe-moreno-marciales.github.io/metodo_pomodoro/
 
 ### Método 2: Servidor Local
