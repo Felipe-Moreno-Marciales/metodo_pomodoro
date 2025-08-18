@@ -25,12 +25,11 @@ Una aplicación web moderna y elegante para gestionar tu tiempo usando la técni
 
 ### Modo Oscuro
 
-🌙 Interfaz elegante con colores suaves para sesiones nocturnas
+🌙 Interfaz elegante con colores suaves para sesiones nocturnas.
 
 ### Modo Claro  
-```
-☀️ Diseño limpio y brillante para trabajo diurno
-```
+
+☀️ Diseño limpio y brillante para trabajo diurno.
 
 ## 🛠️ Tecnologías Utilizadas
 
